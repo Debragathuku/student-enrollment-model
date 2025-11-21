@@ -1,0 +1,6 @@
+Gender,Age,Enrollment Prediction,Enrollment Probability,Enrollment Recommendation,Graduation Prediction,Graduation Probability,Graduation Recommendation
+1,19,YES,75.0,Likely to enroll – standard onboarding,NO,62.0,Moderate risk – monitor progress
+0,20,YES,77.0,Likely to enroll – standard onboarding,NO,54.0,Moderate risk – monitor progress
+1,18,YES,75.0,Likely to enroll – standard onboarding,YES,57.99999999999999,Moderate risk – monitor progress
+0,21,YES,60.0,Likely to enroll – standard onboarding,NO,56.00000000000001,Moderate risk – monitor progress
+1,22,YES,70.0,Likely to enroll – standard onboarding,YES,51.0,Moderate risk – monitor progress
